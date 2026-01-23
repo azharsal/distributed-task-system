@@ -9,7 +9,7 @@ sleep 2
 ./submitJob.sh ls
 sleep 1
 ./submitJob.sh -l
-./submitJob.sh -x
+./submitJob.sh -x 
 
 sleep 1
 echo ""
